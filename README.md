@@ -15,7 +15,7 @@ My goal is to move beyond fragmented, memorization-based curricula and engage di
 
 ## 🚀 Featured Projects
 
-### 1. [Integrated Campus & Academic Portal (`nanzanculturalfestival`)](https://github.com)
+### 1. [Integrated Campus & Academic Portal (`academicsite`)](https://github.com)
 * **Overview:** A full-stack Next.js & Firebase Realtime Database ecosystem combining a **25-Domain Meta-Learning Platform**, a **digital queue ticketing system** (built in 1 day to eliminate paper waste), and a **live IoT laser-target game**.
 * **Key Engineering:** Offloaded sensor processing from the browser to an **OS-less Raspberry Pi Pico WH** via REST API for minimal latency, enforced strict UID-based Firebase security rules, and implemented passive PyQt5 monitoring.
 
@@ -23,9 +23,6 @@ My goal is to move beyond fragmented, memorization-based curricula and engage di
 * **Live Showcase:** [https://github.io](https://github.io)
 * **Overview:** Physical prototyping, optical engineering, and field maintenance log for our cultural festival attraction.
 * **Key Engineering:** Solved dynamic focal-length issues and budget constraints by mathematically calculating the focal point of a **parabola**, 3D-printing a custom reflector lined with aluminum foil, and upgrading field wiring insulation to **heat-shrink tubing**.
-
-### 3. [Chemical Formula & Science Web (`kagakusiki`)](https://github.com)
-* **Overview:** Web-based interactive platform exploring chemical structures, formulas, and foundational scientific principles.
 
 ---
 
